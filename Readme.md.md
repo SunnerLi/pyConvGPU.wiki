@@ -24,3 +24,16 @@ Structure
 Code
 ---------------------
 see [this](https://bitbucket.org/sunerli/pyconvgpu/overview)
+</br>   
+</br>    
+Usage
+---------------------
+compile the share library:
+```
+sudo make
+```
+conduct the python program:
+```
+python main.py
+```
+Notice: this program would use OpenCV to show the result.
