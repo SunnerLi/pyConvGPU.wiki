@@ -23,4 +23,4 @@ Structure
 </br>    
 Code
 ---------------------
-see [this](https://bitbucket.org/sunnerli/pyconvgpu/overview)
+see [this](https://bitbucket.org/sunerli/pyconvgpu/overview)
