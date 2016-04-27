@@ -17,10 +17,10 @@ Structure
 4. convolution!
 5. copy the result to memory
 6. send the result to C function
-7. send the result to Python function and store
+7. send the result to Python function and store   
 </br>   
 </br>    
-Code
+Code   
 ---------------------   
 
 see [this](https://bitbucket.org/sunnerli/pyconvgpu/overview)
