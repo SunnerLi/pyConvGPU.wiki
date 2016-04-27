@@ -20,7 +20,7 @@ Structure
 7. send the result to Python function and store   
 </br>   
 </br>    
-Code   
----------------------   
+Code
+---------------------
 
 see [this](https://bitbucket.org/sunnerli/pyconvgpu/overview)
